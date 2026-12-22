@@ -15,7 +15,6 @@
     <Category/>
     <WebUI>http://[IP]:[PORT:5173]</WebUI>
     <TemplateURL>https://github.com/ngfchl/ptools_unraid_template/raw/main/my-newptools.xml</TemplateURL>
-    <Icon>https://img.ptools.fun/blog/209271688287909_.pic.jpg</Icon>
     <ExtraParams/>
     <PostArgs/>
     <CPUset/>
